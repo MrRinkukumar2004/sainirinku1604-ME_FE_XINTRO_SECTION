@@ -41,6 +41,15 @@ dropdownLinks.forEach((link) => {
   });
 });
 
+// Clicking anywhere outside an open dropdown closes it
+document.addEventListener("click", (e) => {
+  dropdownLinks.forEach((link) => {
+    if (link.classList.contains("link-open") && !link.contains(e.target)) {
+      setDropdown(link, false);
+    }
+  });
+});
+
 /* ---------- Escape closes everything ---------- */
 document.addEventListener("keydown", (e) => {
   if (e.key !== "Escape") return;
