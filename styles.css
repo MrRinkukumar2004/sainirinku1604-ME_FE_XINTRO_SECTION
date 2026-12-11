@@ -147,7 +147,7 @@ nav.active {
   transition: transform var(--transition);
 }
 
-.dropdown-btn[aria-expanded="true"] .arrow {
+.nav-link.link-open .arrow {
   transform: rotate(180deg);
 }
 
@@ -160,7 +160,7 @@ nav.active {
   font-size: 1rem;
 }
 
-.dropdown-btn[aria-expanded="true"] + .dropdown-list {
+.nav-link.link-open .dropdown-list {
   display: flex;
 }
 
@@ -364,8 +364,8 @@ h1 {
     gap: 0.9rem;
   }
 
-  /* Open via JS (aria-expanded), hover, or keyboard focus */
-  .dropdown-btn[aria-expanded="true"] + .dropdown-list,
+  /* Open via JS (.link-open), hover, or keyboard focus */
+  .nav-link.link-open .dropdown-list,
   .nav-link:hover .dropdown-list,
   .nav-link:focus-within .dropdown-list {
     opacity: 1;
